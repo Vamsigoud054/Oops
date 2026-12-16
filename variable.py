@@ -49,15 +49,48 @@
 #instance variables
 
 
-class Employee:
+# class Employee:
+#     def display(self):
+#         self.name = "vamsi" #this is called Instance Variable..
+#         print("name:",emp.name)
+
+#     def vamsi(self):
+#         print("hello:",self.name)
+
+# emp =Employee()
+# emp.display()
+# print()
+# emp.vamsi()
+
+
+
+#working with class and instance variables
+
+class Institute:
+
+    Institute = "Ashoke It"
+
+    def __init__(self,name,city):
+        self.name = name
+        self.city = city
+
     def display(self):
-        self.name = "vamsi" #this is called Instance Variable..
-        print("name:",emp.name)
 
-    def vamsi(self):
-        print("hello:",self.name)
+        print("Institute:",Institute.Institute)
+        print("Employee",self.name)
+        print("City:",self.city)
 
-emp =Employee()
+emp = Institute("vamsi","hyd")
+emp1 = Institute("Ballu","Uk")
 emp.display()
 print()
-emp.vamsi()
+emp1.display()
+emp1.name = "ashoke"
+emp1.display()
+emp.city ="pune"
+emp.display()
+
+
+
+
+    
